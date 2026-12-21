@@ -8,3 +8,4 @@ develop po raz pierwszy
 develop po raz drugi
 develop po raz trzeci
 developujemy o 15stej
+master
