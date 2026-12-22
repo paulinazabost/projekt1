@@ -9,4 +9,4 @@ develop po raz drugi
 develop po raz trzeci
 developujemy o 15stej
 master of develop
-
+linia dopisana na github
