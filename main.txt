@@ -11,3 +11,4 @@ developujemy o 15stej
 master of develop
 linia dopisana na github
 druga linia dopisana na github
+trzecia linia dopisana na github
